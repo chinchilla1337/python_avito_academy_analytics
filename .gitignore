@@ -1,0 +1,18 @@
+# Кеш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Виртуальные окружения
+.venv/
+venv/
+
+# Настройки IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
