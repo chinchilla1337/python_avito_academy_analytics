@@ -1,7 +1,6 @@
-# Кеш Python
+# Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 
 # Jupyter Notebook
 .ipynb_checkpoints/
@@ -9,10 +8,17 @@ __pycache__/
 # Виртуальные окружения
 .venv/
 venv/
+env/
 
-# Настройки IDE
+# Переменные окружения
+.env
+
+# IDE
 .idea/
 .vscode/
 
 # macOS
 .DS_Store
+
+# Тестирование
+.pytest_cache/
