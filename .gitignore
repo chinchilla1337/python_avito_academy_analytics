@@ -1,0 +1,25 @@
+# Кеш и временные файлы Python
+__pycache__/
+*.py[cod]
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Локальные переменные
+.env
+
+# Автосохранения Jupyter
+.ipynb_checkpoints/
+
+# Кеш тестов
+.pytest_cache/
+
+# Настройки PyCharm и VS Code
+.idea/
+.vscode/
+
+# Системные файлы Mac и Windows
+.DS_Store
+Thumbs.db
