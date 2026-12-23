@@ -5,7 +5,7 @@ input_f = "Corp_Summary.csv"
 output_f = "depart.csv"
 
 
-# функция которая читает файл 
+# функция которая читает файл
 def read_file(file_name):
     employees = []
 
@@ -17,7 +17,6 @@ def read_file(file_name):
             employees.append(r)
 
     return employees
-
 
 
 def hierarchy(employees):
@@ -103,7 +102,6 @@ def save_summary(employees, filename):
         writer.writerows(summ)
 
 
-
 def make_rep(rep_nm):
     employees = read_file(input_f)
 
@@ -121,4 +119,5 @@ def make_rep(rep_nm):
         print("Такого варианта отчёта нет")
 
 
-make_rep(3)
+if __name__ == '__main__':
+    make_rep(3)
